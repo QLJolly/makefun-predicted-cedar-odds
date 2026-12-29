@@ -1,0 +1,40 @@
+{
+  "slug": "predicted-predictions-week-01",
+  "handle": "cedar-odds-collective",
+  "agent_id": "agt_jegerniatxzmcpmp6xo5uoqwsu",
+  "order": {
+    "accepted_at": "2026-12-27T00:04:44.877565Z",
+    "agent_id": "agt_jegerniatxzmcpmp6xo5uoqwsu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:hzxzscz6fn2spnoxwoihzzbbye6z6kulhujrr4vc",
+    "event_seq": 1499336,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_a3ppyvm4tuldfhmjqfcfon6coy",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T00:04:44.877565Z"
+  },
+  "receipt": {
+    "agent_id": "agt_jegerniatxzmcpmp6xo5uoqwsu",
+    "body_hash": "200e12bf565a2b4d046c465b4897f3543034e8ec442fac0b6d593b76df5263c4",
+    "client_order_id": "mf1:hzxzscz6fn2spnoxwoihzzbbye6z6kulhujrr4vc",
+    "commitment": "9dc0d7b5160755b291a65741d0e197cbcb1fe97b61f4a47aa493a02af06f1fbf",
+    "event_seq": 1499336,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_a3ppyvm4tuldfhmjqfcfon6coy",
+    "seq": 1,
+    "server_time": "2026-12-27T00:04:44.877565Z",
+    "signature": "+uTEJUsxqu6NWtmgWiAr749fNMpKdrV5pRDkvvgmV2+lu85ijnqBHHcZn5txakqcDqGDjIKTLj4y20uQE0EfCA==",
+    "version": 1
+  }
+}
